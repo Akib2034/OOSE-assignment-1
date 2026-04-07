@@ -1,0 +1,7 @@
+I have used Strategy pattern in my Estimation.java interface which enables a family of algorithms escapsulating each one and making them interchangeable. Here Estimation interface represents the common interface and the concrete classes(HighestEstimate,MedianEstimate and Revise) implement this interface.
+Each concrete classes implements the 'estimateEffort' with different algorithms.
+HighestEstimate returns the maximum value from a list of estimamtes.
+MedianEstimate return the median value from the list of estimates.
+And Revise approaches the user to input the estimate.
+
+There is no Composite Pattern in my project. I have tried to to implement a Task abstract which would have CompositeTask and LeafTask.But I could not implement it to parse data from a file and load the data. So there is no composite pattern in this project.
